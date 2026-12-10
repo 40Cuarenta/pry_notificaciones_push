@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "757934647332",
+    "project_id": "appnotificaciones-caca5",
+    "storage_bucket": "appnotificaciones-caca5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:757934647332:android:479b36820ee1cb7f7f50b1",
+        "android_client_info": {
+          "package_name": "com.example.pry_notificaciones_push"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpRWyyfPRRtcURyyTZR_naRozlX0NSjww"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

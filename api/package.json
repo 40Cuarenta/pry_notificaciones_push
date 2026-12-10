@@ -1,0 +1,9 @@
+{
+  "name":"miga-cafe-api",
+  "version":"1.0.0",
+  "private":true,
+  "type":"module",
+  "scripts":{"start":"node servidor.js","iniciar":"node iniciar.js","test":"node --test"},
+  "engines":{"node":">=22"},
+  "dependencies":{"express":"^5.1.0","firebase-admin":"^13.6.0"}
+}

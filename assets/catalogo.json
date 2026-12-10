@@ -1,0 +1,20 @@
+{
+  "sucursales": [
+    {"id":"centro","nombre":"Local Centro","minutos":8},
+    {"id":"campus","nombre":"Local Campus","minutos":12}
+  ],
+  "personalizacion": {
+    "tamanos": {"Chico":0,"Mediano":50,"Grande":100},
+    "leches": {"Entera":0,"Deslactosada":0,"Avena":50,"Almendra":50},
+    "extras": {"Shot extra":75,"Vainilla":25,"Caramelo":25}
+  },
+  "productos": [
+    {"id":"flat-white","nombre":"Flat White","descripcion":"Espresso doble con leche sedosa y notas de cacao.","categoria":"Café caliente","precio":350,"bebida":true,"foto":"flat-white.jpg"},
+    {"id":"latte","nombre":"Latte de la casa","descripcion":"Espresso equilibrado con leche vaporizada.","categoria":"Café caliente","precio":325,"bebida":true,"foto":"latte.jpg"},
+    {"id":"iced","nombre":"Latte con hielo","descripcion":"Espresso suave, leche fría y hielo.","categoria":"Café frío","precio":400,"bebida":true,"frio":true,"temporada":true,"foto":"iced.jpg"},
+    {"id":"matcha","nombre":"Matcha Latte","descripcion":"Té verde japonés batido con leche.","categoria":"Matcha y té","precio":450,"bebida":true,"temporada":true,"foto":"matcha.jpg"},
+    {"id":"croissant","nombre":"Croissant","descripcion":"Hojaldre dorado con mantequilla.","categoria":"Panadería","precio":225,"foto":"croissant.jpg"},
+    {"id":"brownie","nombre":"Brownie de cacao","descripcion":"Centro suave y chocolate intenso.","categoria":"Panadería","precio":250,"foto":"brownie.jpg"},
+    {"id":"combo","nombre":"Croissant + Latte","descripcion":"Un latte de la casa y un croissant de mantequilla.","categoria":"Combos","precio":499,"foto":"combo.jpg"}
+  ]
+}
